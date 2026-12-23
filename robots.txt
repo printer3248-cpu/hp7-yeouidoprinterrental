@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://yeouidoprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:b770906d7691d062587e6e3dd9cfbadd1dc032cd8915f4731043f24a64f17369:+ycxTMckyLE/oPolAslP4Q==
